@@ -26,6 +26,8 @@
 
 Documentation: [usa.zintrust.com](https://usa.zintrust.com)
 
+> **Migrating an existing Laravel app?** Follow the step-by-step [Laravel migration guide](https://zintrust.com/laravel-migration) to move your authentication setup to `universal-social-auth`.
+
 Support this project through [GitHub Sponsors](https://github.com/sponsors/diadal) or [Patreon](https://www.patreon.com/diadal).
 
 **universal-social-auth** is easily configurable solution for frontend frameworks [Vue2.js](https://vuejs.org/), [Vue3.js](https://v3.vuejs.org/), [Nuxtjs](https://nuxtjs.org/), [React](https://reactjs.org/), [Angularjs](https://angularjs.org/), [Otherjs Framework that support TypeScript & JavaScript](https://www.typescriptlang.org/) &
@@ -352,6 +354,8 @@ async function useLoginFirst (e: User) {
 ```
 
 ### Vue is Done let move to backend config `Laravel` with `Socialite`
+
+> **Coming from an existing Laravel social login setup?** The [Laravel migration guide](https://zintrust.com/laravel-migration) walks through the upgrade.
 
 #### Laravel Router
 
