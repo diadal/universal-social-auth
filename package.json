@@ -1,6 +1,6 @@
 {
   "name": "universal-social-auth",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Social Authentication for web and PWA, with a Capacitor adapter for iOS/Android (device verification pending)",
   "main": "dist/index.js",
   "module": "dist/index.js",
@@ -160,8 +160,9 @@
     "vite": "^8.3.5"
   },
   "overrides": {
-    "minimatch": "^11.0.4",
-    "glob": "^14.0.3",
+    "minimatch": "^11.0.12",
+    "glob": "^14.0.9",
+    "cross-spawn": "^7.1.2",
     "deepmerge": "4.3.1"
   }
 }
